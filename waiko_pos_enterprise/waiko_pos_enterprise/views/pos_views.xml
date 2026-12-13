@@ -1,0 +1,101 @@
+<odoo>
+  <record id="view_waiko_pos_floor_tree" model="ir.ui.view">
+    <field name="name">waiko.pos.floor.tree</field>
+    <field name="model">waiko.pos.floor</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="sequence"/>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="pos_config_id"/>
+        <field name="active"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_pos_table_tree" model="ir.ui.view">
+    <field name="name">waiko.pos.table.tree</field>
+    <field name="model">waiko.pos.table</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="floor_id"/>
+        <field name="name"/>
+        <field name="seats"/>
+        <field name="active"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_pos_receipt_form" model="ir.ui.view">
+    <field name="name">waiko.pos.receipt.template.form</field>
+    <field name="model">waiko.pos.receipt.template</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <group>
+              <field name="company_id"/>
+              <field name="template"/>
+              <field name="paper"/>
+              <field name="company"/>
+              <field name="header"/>
+              <field name="footer"/>
+              <field name="vat"/>
+            </group>
+            <group>
+              <field name="address"/>
+              <field name="phone"/>
+              <field name="cashier"/>
+              <field name="logo_height"/>
+              <field name="show_logo"/>
+              <field name="show_tax"/>
+              <field name="show_address"/>
+              <field name="show_phone"/>
+              <field name="show_cashier"/>
+              <field name="show_discounts"/>
+              <field name="show_qr"/>
+              <field name="show_signature"/>
+            </group>
+          </group>
+          <group string="Mobile JSON payload"><field name="template_json" readonly="1"/></group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="view_waiko_pos_return_approval_tree" model="ir.ui.view">
+    <field name="name">waiko.pos.return.approval.tree</field>
+    <field name="model">waiko.pos.return.approval</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="approved_at"/>
+        <field name="order_id"/>
+        <field name="supervisor_user_id"/>
+        <field name="method"/>
+        <field name="company_id"/>
+      </tree>
+    </field>
+  </record>
+  <record id="action_waiko_pos_floors" model="ir.actions.act_window">
+    <field name="name">Restaurant Floors</field>
+    <field name="res_model">waiko.pos.floor</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_pos_tables" model="ir.actions.act_window">
+    <field name="name">Restaurant Tables</field>
+    <field name="res_model">waiko.pos.table</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_pos_receipts" model="ir.actions.act_window">
+    <field name="name">Receipt Designer</field>
+    <field name="res_model">waiko.pos.receipt.template</field>
+    <field name="view_mode">form</field>
+  </record>
+  <record id="action_waiko_pos_return_approvals" model="ir.actions.act_window">
+    <field name="name">Return Approvals</field>
+    <field name="res_model">waiko.pos.return.approval</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_waiko_pos" name="OC ERP POS" parent="waiko_oc_base.menu_waiko_oc_root" groups="point_of_sale.group_pos_user"/>
+  <menuitem id="menu_waiko_pos_floors" name="Floors" parent="menu_waiko_pos" action="action_waiko_pos_floors"/>
+  <menuitem id="menu_waiko_pos_tables" name="Tables" parent="menu_waiko_pos" action="action_waiko_pos_tables"/>
+  <menuitem id="menu_waiko_pos_receipts" name="Receipt Designer" parent="menu_waiko_pos" action="action_waiko_pos_receipts"/>
+  <menuitem id="menu_waiko_pos_return_approvals" name="Return Approvals" parent="menu_waiko_pos" action="action_waiko_pos_return_approvals"/>
+</odoo>
