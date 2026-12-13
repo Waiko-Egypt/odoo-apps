@@ -1,0 +1,23 @@
+{
+    "name": "Waiko POS Extensions",
+    "summary": "Restaurant tables, split bills, refund audit and receipt designer",
+    "version": "19.0.1.0.0",
+    "author": "Waiko Egypt - Eng. Mohamed Wally",
+    "website": "https://mohamed-wally.com",
+    "support": "info@mohamed-wally.com",
+    "maintainer": "Eng. Mohamed Wally (WhatsApp: +201066672424)",
+    "license": "OPL-1",
+    "price": 25.0,
+    "currency": "USD",
+    "images": ["static/description/banner.png"],
+    "category": "Point of Sale",
+    "depends": ["waiko_oc_base", "point_of_sale"],
+    "data": [
+        "security/ir.model.access.csv",
+        "security/rules.xml",
+        "views/pos_views.xml",
+    ],
+    "installable": True,
+    "application": False,
+    "auto_install": True,
+}
