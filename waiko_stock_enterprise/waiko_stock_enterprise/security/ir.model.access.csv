@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_waiko_stock_count_user,waiko.stock.count user,model_waiko_stock_cycle_count,stock.group_stock_user,1,1,1,0
+access_waiko_stock_count_line_user,waiko.stock.count.line user,model_waiko_stock_cycle_count_line,stock.group_stock_user,1,1,1,0
+access_waiko_stock_expiry_user,waiko.stock.expiry user,model_waiko_stock_expiry_alert,stock.group_stock_user,1,1,1,0
+access_waiko_stock_expiry_log_user,waiko.stock.expiry.log user,model_waiko_stock_expiry_alert_log,stock.group_stock_user,1,1,1,0

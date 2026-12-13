@@ -1,0 +1,166 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "OC ERP POS"
+msgstr "نقاط بيع OC ERP"
+
+msgid "Floors"
+msgstr "الطوابق"
+
+msgid "Tables"
+msgstr "الطاولات"
+
+msgid "Restaurant Floors"
+msgstr "طوابق المطعم"
+
+msgid "Restaurant Tables"
+msgstr "طاولات المطعم"
+
+msgid "Receipt Designer"
+msgstr "مصمم الإيصال"
+
+msgid "Return Approvals"
+msgstr "اعتمادات المرتجعات"
+
+msgid "Supervisor Badge QR"
+msgstr "رمز QR لشارة المشرف"
+
+msgid "Supervisor PIN"
+msgstr "الرقم السري للمشرف"
+
+msgid "Remote OTP"
+msgstr "رمز تحقق عن بُعد"
+
+msgid "Classic"
+msgstr "كلاسيكي"
+
+msgid "Compact"
+msgstr "مضغوط"
+
+msgid "Detailed"
+msgstr "مفصل"
+
+msgid "58 mm"
+msgstr "٥٨ مم"
+
+msgid "80 mm"
+msgstr "٨٠ مم"
+
+msgid "Mobile JSON payload"
+msgstr "بيانات JSON للتطبيق"
+
+msgid "POS restaurant floor"
+msgstr "طابق مطعم نقاط البيع"
+
+msgid "POS restaurant table"
+msgstr "طاولة مطعم نقاط البيع"
+
+msgid "POS split bill payment allocation"
+msgstr "توزيع دفعة تقسيم فاتورة نقاط البيع"
+
+msgid "POS return supervisor approval"
+msgstr "اعتماد مشرف مرتجع نقاط البيع"
+
+msgid "OC ERP receipt designer template"
+msgstr "قالب مصمم إيصالات OC ERP"
+
+msgid "POS return verification log"
+msgstr "سجل التحقق من مرتجع نقاط البيع"
+
+msgid "Floor"
+msgstr "الطابق"
+
+msgid "Seats"
+msgstr "المقاعد"
+
+msgid "Payment Method"
+msgstr "طريقة الدفع"
+
+msgid "Supervisor"
+msgstr "المشرف"
+
+msgid "Approval Date"
+msgstr "تاريخ الاعتماد"
+
+msgid "Challenge Reference"
+msgstr "مرجع التحدي"
+
+msgid "Verification Note"
+msgstr "ملاحظة التحقق"
+
+msgid "Template"
+msgstr "القالب"
+
+msgid "Paper"
+msgstr "الورق"
+
+msgid "Header"
+msgstr "الترويسة"
+
+msgid "Footer"
+msgstr "التذييل"
+
+msgid "VAT"
+msgstr "ضريبة القيمة المضافة"
+
+msgid "Cashier"
+msgstr "أمين الصندوق"
+
+msgid "Show Logo"
+msgstr "إظهار الشعار"
+
+msgid "Logo Height"
+msgstr "ارتفاع الشعار"
+
+msgid "Show Tax"
+msgstr "إظهار الضريبة"
+
+msgid "Show Address"
+msgstr "إظهار العنوان"
+
+msgid "Show Phone"
+msgstr "إظهار الهاتف"
+
+msgid "Show Cashier"
+msgstr "إظهار أمين الصندوق"
+
+msgid "Show Discounts"
+msgstr "إظهار الخصومات"
+
+msgid "Show QR"
+msgstr "إظهار رمز QR"
+
+msgid "Show Signature"
+msgstr "إظهار التوقيع"
+
+msgid "A table must have at least one seat."
+msgstr "يجب أن تحتوي الطاولة على مقعد واحد على الأقل."
+
+msgid "A split payment amount must be positive."
+msgstr "يجب أن يكون مبلغ الدفع المقسّم موجباً."
+
+msgid "The order and approval must belong to the same company."
+msgstr "يجب أن ينتمي الطلب والاعتماد إلى الشركة نفسها."
+
+msgid "POS Return Approval"
+msgstr "اعتماد مرتجع نقاط البيع"
+
+msgid "POS floors by company"
+msgstr "طوابق نقاط البيع حسب الشركة"
+
+msgid "POS tables by company"
+msgstr "طاولات نقاط البيع حسب الشركة"
+
+msgid "POS bill split allocations by company"
+msgstr "توزيعات تقسيم فواتير نقاط البيع حسب الشركة"
+
+msgid "POS return approvals by company"
+msgstr "اعتمادات مرتجعات نقاط البيع حسب الشركة"
+
+msgid "Receipt templates by company"
+msgstr "قوالب الإيصالات حسب الشركة"
+
+msgid "POS return verification logs by company"
+msgstr "سجلات التحقق من مرتجعات نقاط البيع حسب الشركة"

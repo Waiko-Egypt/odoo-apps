@@ -1,0 +1,104 @@
+<odoo>
+  <record id="view_waiko_hr_geofence_tree" model="ir.ui.view">
+    <field name="name">waiko.hr.geofence.tree</field>
+    <field name="model">waiko.hr.geofence</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="branch_code"/>
+        <field name="company_id"/>
+        <field name="latitude"/>
+        <field name="longitude"/>
+        <field name="radius_meters"/>
+        <field name="active"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_hr_loan_tree" model="ir.ui.view">
+    <field name="name">waiko.hr.loan.tree</field>
+    <field name="model">waiko.hr.loan</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="employee_id"/>
+        <field name="date"/>
+        <field name="amount"/>
+        <field name="installment_count"/>
+        <field name="state"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_hr_loan_form" model="ir.ui.view">
+    <field name="name">waiko.hr.loan.form</field>
+    <field name="model">waiko.hr.loan</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_submit" type="object" string="Submit"/>
+          <button name="action_approve" type="object" string="Approve"/>
+          <button name="action_reject" type="object" string="Reject"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="employee_id"/>
+            <field name="company_id"/>
+            <field name="date"/>
+            <field name="amount"/>
+            <field name="installment_count"/>
+            <field name="note"/>
+          </group>
+          <field name="installment_ids">
+            <tree>
+              <field name="sequence"/>
+              <field name="due_date"/>
+              <field name="amount"/>
+              <field name="payslip_reference"/>
+              <field name="deducted_date"/>
+              <field name="state"/>
+            </tree>
+          </field>
+        </sheet>
+        <div class="oe_chatter">
+          <field name="message_follower_ids"/>
+          <field name="activity_ids"/>
+          <field name="message_ids"/>
+        </div>
+      </form>
+    </field>
+  </record>
+  <record id="view_waiko_hr_document_tree" model="ir.ui.view">
+    <field name="name">waiko.hr.document.tree</field>
+    <field name="model">waiko.hr.document</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="employee_id"/>
+        <field name="document_type"/>
+        <field name="document_number"/>
+        <field name="expiry_date"/>
+        <field name="alert_days"/>
+      </tree>
+    </field>
+  </record>
+  <record id="action_waiko_hr_geofences" model="ir.actions.act_window">
+    <field name="name">Attendance Locations</field>
+    <field name="res_model">waiko.hr.geofence</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_hr_loans" model="ir.actions.act_window">
+    <field name="name">Employee Loans</field>
+    <field name="res_model">waiko.hr.loan</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_hr_documents" model="ir.actions.act_window">
+    <field name="name">Employee Documents</field>
+    <field name="res_model">waiko.hr.document</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_waiko_hr" name="OC ERP HR" parent="waiko_oc_base.menu_waiko_oc_root" groups="hr.group_hr_user"/>
+  <menuitem id="menu_waiko_hr_geofences" name="Attendance Locations" parent="menu_waiko_hr" action="action_waiko_hr_geofences"/>
+  <menuitem id="menu_waiko_hr_loans" name="Employee Loans" parent="menu_waiko_hr" action="action_waiko_hr_loans"/>
+  <menuitem id="menu_waiko_hr_documents" name="Employee Documents" parent="menu_waiko_hr" action="action_waiko_hr_documents"/>
+</odoo>
