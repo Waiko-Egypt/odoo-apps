@@ -1,0 +1,97 @@
+<odoo>
+  <record id="view_waiko_asset_tree" model="ir.ui.view">
+    <field name="name">waiko.account.asset.tree</field>
+    <field name="model">waiko.account.asset</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="category_id"/>
+        <field name="company_id"/>
+        <field name="acquisition_date"/>
+        <field name="gross_value"/>
+        <field name="depreciated_value"/>
+        <field name="residual_value"/>
+        <field name="state"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_asset_form" model="ir.ui.view">
+    <field name="name">waiko.account.asset.form</field>
+    <field name="model">waiko.account.asset</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_start_depreciation" type="object" string="Start depreciation"/>
+          <button name="action_post_acquisition" type="object" string="Post acquisition"/>
+          <button name="action_post_due_depreciation" type="object" string="Post due depreciation"/>
+          <button name="action_cancel" type="object" string="Cancel"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet>
+          <group>
+            <group>
+              <field name="name"/>
+              <field name="category_id"/>
+              <field name="company_id"/>
+              <field name="partner_id"/>
+              <field name="acquisition_move_id"/>
+            </group>
+            <group>
+              <field name="acquisition_date"/>
+              <field name="gross_value"/>
+              <field name="salvage_value"/>
+              <field name="duration_months"/>
+              <field name="depreciation_period"/>
+              <field name="depreciated_value"/>
+              <field name="residual_value"/>
+            </group>
+          </group>
+          <notebook>
+            <page string="Depreciation schedule">
+              <field name="depreciation_line_ids">
+                <tree editable="bottom">
+                  <field name="sequence"/>
+                  <field name="depreciation_date"/>
+                  <field name="amount"/>
+                  <field name="move_id"/>
+                  <field name="state"/>
+                </tree>
+              </field>
+            </page>
+          </notebook>
+        </sheet>
+        <div class="oe_chatter">
+          <field name="message_follower_ids"/>
+          <field name="activity_ids"/>
+          <field name="message_ids"/>
+        </div>
+      </form>
+    </field>
+  </record>
+  <record id="view_waiko_asset_category_tree" model="ir.ui.view">
+    <field name="name">waiko.account.asset.category.tree</field>
+    <field name="model">waiko.account.asset.category</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="journal_id"/>
+        <field name="default_duration_months"/>
+        <field name="default_period"/>
+      </tree>
+    </field>
+  </record>
+  <record id="action_waiko_assets" model="ir.actions.act_window">
+    <field name="name">Fixed Assets</field>
+    <field name="res_model">waiko.account.asset</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_asset_categories" model="ir.actions.act_window">
+    <field name="name">Asset Categories</field>
+    <field name="res_model">waiko.account.asset.category</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_waiko_account_assets" name="Fixed Assets" parent="waiko_oc_base.menu_waiko_oc_root" groups="account.group_account_user"/>
+  <menuitem id="menu_waiko_assets" name="Assets" parent="menu_waiko_account_assets" action="action_waiko_assets"/>
+  <menuitem id="menu_waiko_asset_categories" name="Categories" parent="menu_waiko_account_assets" action="action_waiko_asset_categories" groups="account.group_account_manager"/>
+</odoo>
