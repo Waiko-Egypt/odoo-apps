@@ -1,0 +1,118 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "OC ERP Inventory"
+msgstr "مخزون OC ERP"
+
+msgid "Cycle Counts"
+msgstr "الجرد الدوري"
+
+msgid "Expiry Rules"
+msgstr "قواعد انتهاء الصلاحية"
+
+msgid "Expiry Alerts"
+msgstr "تنبيهات انتهاء الصلاحية"
+
+msgid "Require lot scan on receipts/transfers"
+msgstr "إلزام مسح رقم التشغيلة عند الاستلام والتحويل"
+
+msgid "Require serial scan on receipts/transfers"
+msgstr "إلزام مسح الرقم التسلسلي عند الاستلام والتحويل"
+
+msgid "Scrap reason"
+msgstr "سبب الهالك"
+
+msgid "Damaged"
+msgstr "تالف"
+
+msgid "Expired"
+msgstr "منتهي الصلاحية"
+
+msgid "Quality failure"
+msgstr "فشل الجودة"
+
+msgid "Process loss"
+msgstr "فاقد العملية"
+
+msgid "Start count"
+msgstr "بدء الجرد"
+
+msgid "Apply inventory"
+msgstr "تطبيق الجرد"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Inventory cycle count session"
+msgstr "جلسة جرد دوري للمخزون"
+
+msgid "Inventory cycle count line"
+msgstr "بند الجرد الدوري للمخزون"
+
+msgid "Product and lot expiry alert rule"
+msgstr "قاعدة تنبيه انتهاء صلاحية المنتج والتشغيلة"
+
+msgid "Lot expiry alert"
+msgstr "تنبيه انتهاء صلاحية التشغيلة"
+
+msgid "Count Date"
+msgstr "تاريخ الجرد"
+
+msgid "Counted Quantity"
+msgstr "الكمية المعدودة"
+
+msgid "Expected Quantity"
+msgstr "الكمية المتوقعة"
+
+msgid "Difference"
+msgstr "الفرق"
+
+msgid "Lot Reference"
+msgstr "مرجع التشغيلة"
+
+msgid "Days Before Expiry"
+msgstr "الأيام السابقة للانتهاء"
+
+msgid "Acknowledged"
+msgstr "تم الإقرار"
+
+msgid "OC ERP Lot and Serial Policy"
+msgstr "سياسة التشغيلة والرقم التسلسلي لـ OC ERP"
+
+msgid "Only draft cycle counts can be started."
+msgstr "يمكن بدء جلسات الجرد المسودة فقط."
+
+msgid "Only in-progress cycle counts can be validated."
+msgstr "يمكن اعتماد جلسات الجرد قيد التنفيذ فقط."
+
+msgid "Enter a counted quantity for every cycle-count line."
+msgstr "أدخل الكمية المعدودة لكل بند في الجرد."
+
+msgid "Expiry alert lead time cannot be negative."
+msgstr "لا يمكن أن تكون مهلة تنبيه الانتهاء سالبة."
+
+msgid "%(product)s expires %(date)s"
+msgstr "تنتهي صلاحية %(product)s في %(date)s"
+
+msgid "A lot or serial number must be scanned for %(product)s."
+msgstr "يجب مسح رقم التشغيلة أو الرقم التسلسلي للمنتج %(product)s."
+
+msgid "Cycle count sessions by company"
+msgstr "جلسات الجرد الدوري حسب الشركة"
+
+msgid "Cycle count lines by company"
+msgstr "بنود الجرد الدوري حسب الشركة"
+
+msgid "Expiry alert rules by company"
+msgstr "قواعد تنبيه انتهاء الصلاحية حسب الشركة"
+
+msgid "Expiry alerts by company"
+msgstr "تنبيهات انتهاء الصلاحية حسب الشركة"
+
+msgid "Expiry Alert Rules"
+msgstr "قواعد تنبيه انتهاء الصلاحية"
+
+msgid "OC ERP: lot expiry alert scan"
+msgstr "OC ERP: فحص تنبيهات صلاحية التشغيلات"
