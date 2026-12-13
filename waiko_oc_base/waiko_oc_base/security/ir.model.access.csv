@@ -1,6 +1,0 @@
-id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
-access_waiko_oc_audit_user,waiko.oc.audit user,model_waiko_oc_audit_log,base.group_user,1,0,0,0
-access_waiko_oc_audit_system,waiko.oc.audit system,model_waiko_oc_audit_log,base.group_system,1,1,1,1
-access_waiko_oc_backup_system,waiko.oc.backup system,model_waiko_oc_backup_log,base.group_system,1,1,1,1
-access_waiko_oc_license_system,waiko.oc.license system,model_waiko_oc_license,base.group_system,1,1,1,1
-access_waiko_oc_info_user,waiko.oc.info user,model_waiko_oc_erp_info,base.group_user,1,0,0,0
