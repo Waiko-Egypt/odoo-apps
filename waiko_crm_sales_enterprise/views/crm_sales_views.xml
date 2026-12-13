@@ -1,0 +1,92 @@
+<odoo>
+  <record id="view_waiko_sale_approval_rule_tree" model="ir.ui.view">
+    <field name="name">waiko.sale.approval.rule.tree</field>
+    <field name="model">waiko.sale.approval.rule</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="discount_threshold"/>
+        <field name="approver_id"/>
+        <field name="active"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_sale_discount_approval_tree" model="ir.ui.view">
+    <field name="name">waiko.sale.discount.approval.tree</field>
+    <field name="model">waiko.sale.discount.approval</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="request_date"/>
+        <field name="order_id"/>
+        <field name="requester_id"/>
+        <field name="approver_id"/>
+        <field name="discount_percent"/>
+        <field name="state"/>
+        <field name="company_id"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_sale_discount_approval_form" model="ir.ui.view">
+    <field name="name">waiko.sale.discount.approval.form</field>
+    <field name="model">waiko.sale.discount.approval</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_approve" type="object" string="Approve"/>
+          <button name="action_reject" type="object" string="Reject"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="order_id"/>
+            <field name="company_id"/>
+            <field name="requester_id"/>
+            <field name="approver_id"/>
+            <field name="request_date"/>
+            <field name="approval_date"/>
+            <field name="discount_percent"/>
+            <field name="note"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="view_waiko_sale_order_discount" model="ir.ui.view">
+    <field name="name">sale.order.form.waiko.discount.approval</field>
+    <field name="model">sale.order</field>
+    <field name="inherit_id" ref="sale.view_order_form"/>
+    <field name="arch" type="xml">
+      <xpath expr="//header" position="inside">
+        <button name="action_request_waiko_discount_approval" type="object" string="Request discount approval"/>
+      </xpath>
+      <xpath expr="//sheet" position="inside">
+        <group string="OC ERP Sales">
+          <field name="waiko_discount_approval_state"/>
+          <field name="waiko_discount_approval_ids" readonly="1">
+            <tree>
+              <field name="request_date"/>
+              <field name="discount_percent"/>
+              <field name="state"/>
+            </tree>
+          </field>
+          <field name="waiko_whatsapp_template"/>
+        </group>
+      </xpath>
+    </field>
+  </record>
+  <record id="action_waiko_sale_rules" model="ir.actions.act_window">
+    <field name="name">Discount Approval Rules</field>
+    <field name="res_model">waiko.sale.approval.rule</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_sale_approvals" model="ir.actions.act_window">
+    <field name="name">Discount Approvals</field>
+    <field name="res_model">waiko.sale.discount.approval</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_waiko_crm_sales" name="OC ERP Sales" parent="waiko_oc_base.menu_waiko_oc_root" groups="sales_team.group_sale_user"/>
+  <menuitem id="menu_waiko_sale_rules" name="Discount Rules" parent="menu_waiko_crm_sales" action="action_waiko_sale_rules" groups="sales_team.group_sale_manager"/>
+  <menuitem id="menu_waiko_sale_approvals" name="Discount Approvals" parent="menu_waiko_crm_sales" action="action_waiko_sale_approvals"/>
+</odoo>
