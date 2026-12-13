@@ -1,0 +1,100 @@
+<odoo>
+  <record id="view_waiko_stock_count_tree" model="ir.ui.view">
+    <field name="name">waiko.stock.cycle.count.tree</field>
+    <field name="model">waiko.stock.cycle.count</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="count_date"/>
+        <field name="location_id"/>
+        <field name="user_id"/>
+        <field name="company_id"/>
+        <field name="state"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_stock_count_form" model="ir.ui.view">
+    <field name="name">waiko.stock.cycle.count.form</field>
+    <field name="model">waiko.stock.cycle.count</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_start" type="object" string="Start count"/>
+          <button name="action_validate" type="object" string="Apply inventory"/>
+          <button name="action_cancel" type="object" string="Cancel"/>
+          <field name="state" widget="statusbar"/>
+        </header>
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="company_id"/>
+            <field name="location_id"/>
+            <field name="count_date"/>
+            <field name="user_id"/>
+          </group>
+          <field name="line_ids">
+            <tree editable="bottom">
+              <field name="product_id" readonly="1"/>
+              <field name="lot_reference" readonly="1"/>
+              <field name="expected_quantity" readonly="1"/>
+              <field name="counted_quantity"/>
+              <field name="counted"/>
+              <field name="difference"/>
+            </tree>
+          </field>
+        </sheet>
+        <div class="oe_chatter">
+          <field name="message_follower_ids"/>
+          <field name="activity_ids"/>
+          <field name="message_ids"/>
+        </div>
+      </form>
+    </field>
+  </record>
+  <record id="view_waiko_product_category_form" model="ir.ui.view">
+    <field name="name">product.category.form.waiko.tracking</field>
+    <field name="model">product.category</field>
+    <field name="inherit_id" ref="product.product_category_form_view"/>
+    <field name="arch" type="xml">
+      <xpath expr="//group[@name='first']" position="after">
+        <group string="OC ERP Lot and Serial Policy">
+          <field name="waiko_require_lot_scan"/>
+          <field name="waiko_require_serial_scan"/>
+        </group>
+      </xpath>
+    </field>
+  </record>
+  <record id="view_waiko_stock_expiry_tree" model="ir.ui.view">
+    <field name="name">waiko.stock.expiry.alert.tree</field>
+    <field name="model">waiko.stock.expiry.alert</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="product_id"/>
+        <field name="days_before_expiry"/>
+        <field name="last_run"/>
+        <field name="active"/>
+      </tree>
+    </field>
+  </record>
+  <record id="action_waiko_stock_counts" model="ir.actions.act_window">
+    <field name="name">Cycle Counts</field>
+    <field name="res_model">waiko.stock.cycle.count</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_stock_expiry" model="ir.actions.act_window">
+    <field name="name">Expiry Alert Rules</field>
+    <field name="res_model">waiko.stock.expiry.alert</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <record id="action_waiko_stock_expiry_logs" model="ir.actions.act_window">
+    <field name="name">Expiry Alerts</field>
+    <field name="res_model">waiko.stock.expiry.alert.log</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_waiko_stock" name="OC ERP Inventory" parent="waiko_oc_base.menu_waiko_oc_root" groups="stock.group_stock_user"/>
+  <menuitem id="menu_waiko_stock_counts" name="Cycle Counts" parent="menu_waiko_stock" action="action_waiko_stock_counts"/>
+  <menuitem id="menu_waiko_stock_expiry_rules" name="Expiry Rules" parent="menu_waiko_stock" action="action_waiko_stock_expiry"/>
+  <menuitem id="menu_waiko_stock_expiry_logs" name="Expiry Alerts" parent="menu_waiko_stock" action="action_waiko_stock_expiry_logs"/>
+</odoo>

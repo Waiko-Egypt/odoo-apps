@@ -1,0 +1,51 @@
+<odoo>
+  <record id="action_report_partner_statement" model="ir.actions.report">
+    <field name="name">Partner Statement</field>
+    <field name="model">res.partner</field>
+    <field name="report_type">qweb-pdf</field>
+    <field name="report_name">waiko_account_enterprise.partner_statement</field>
+    <field name="report_file">waiko_account_enterprise.partner_statement</field>
+    <field name="binding_model_id" ref="base.model_res_partner"/>
+    <field name="binding_type">report</field>
+    <field name="print_report_name">'Partner Statement - %s' % (object.name)</field>
+  </record>
+  <template id="partner_statement">
+    <t t-call="web.html_container">
+      <t t-foreach="docs" t-as="doc">
+        <t t-call="web.external_layout" t-lang="doc.lang or 'en_US'">
+          <div class="page" t-att-dir="'rtl' if (doc.lang or '').startswith('ar') else 'ltr'">
+            <h2>Partner Statement</h2>
+            <p><strong>Partner:</strong> <span t-field="doc.name"/></p>
+            <p><strong>Company:</strong> <span t-field="company.name"/></p>
+            <p t-if="date_from or date_to">
+              <strong>Period:</strong>
+              <span t-esc="date_from or '-'"/> — <span t-esc="date_to or '-'"/>
+            </p>
+            <table class="table table-sm">
+              <thead>
+                <tr>
+                  <th>Date</th><th>Journal Entry</th><th>Account</th>
+                  <th>Label</th><th class="text-end">Debit</th>
+                  <th class="text-end">Credit</th><th class="text-end">Balance</th>
+                </tr>
+              </thead>
+              <tbody>
+                <t t-set="running_balance" t-value="0.0"/>
+                <tr t-foreach="lines_by_partner.get(doc.id, [])" t-as="line">
+                  <t t-set="running_balance" t-value="running_balance + line.debit - line.credit"/>
+                  <td><span t-field="line.date"/></td>
+                  <td><span t-field="line.move_id.name"/></td>
+                  <td><span t-field="line.account_id.display_name"/></td>
+                  <td><span t-field="line.name"/></td>
+                  <td class="text-end"><span t-field="line.debit"/></td>
+                  <td class="text-end"><span t-field="line.credit"/></td>
+                  <td class="text-end"><span t-esc="running_balance" t-options="{'widget': 'monetary', 'display_currency': company.currency_id}"/></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </t>
+      </t>
+    </t>
+  </template>
+</odoo>

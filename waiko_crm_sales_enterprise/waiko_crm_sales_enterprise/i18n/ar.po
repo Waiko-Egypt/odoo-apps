@@ -1,0 +1,124 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "OC ERP Sales"
+msgstr "مبيعات OC ERP"
+
+msgid "Discount Approval Rules"
+msgstr "قواعد اعتماد الخصومات"
+
+msgid "Discount Approvals"
+msgstr "اعتمادات الخصومات"
+
+msgid "Request discount approval"
+msgstr "طلب اعتماد الخصم"
+
+msgid "Business card image"
+msgstr "صورة بطاقة العمل"
+
+msgid "Scanned business card text"
+msgstr "النص المستخرج من بطاقة العمل"
+
+msgid "Enrichment metadata"
+msgstr "بيانات الإثراء"
+
+msgid "Not enriched"
+msgstr "غير مُثرى"
+
+msgid "Pending"
+msgstr "قيد الانتظار"
+
+msgid "Enriched"
+msgstr "تم الإثراء"
+
+msgid "Failed"
+msgstr "فشل"
+
+msgid "Requested"
+msgstr "مطلوب"
+
+msgid "Approved"
+msgstr "معتمد"
+
+msgid "Rejected"
+msgstr "مرفوض"
+
+msgid "Approve"
+msgstr "اعتماد"
+
+msgid "Reject"
+msgstr "رفض"
+
+msgid "Only a sales manager may approve a discount request."
+msgstr "يمكن لمدير المبيعات فقط اعتماد طلب الخصم."
+
+msgid "Sales discount approval rule"
+msgstr "قاعدة اعتماد خصومات المبيعات"
+
+msgid "Sales discount approval request"
+msgstr "طلب اعتماد خصم المبيعات"
+
+msgid "Not required"
+msgstr "غير مطلوب"
+
+msgid "Approval requested"
+msgstr "تم طلب الاعتماد"
+
+msgid "Discount Threshold"
+msgstr "حد الخصم"
+
+msgid "Approver"
+msgstr "المعتمد"
+
+msgid "Requester"
+msgstr "مقدم الطلب"
+
+msgid "Request Date"
+msgstr "تاريخ الطلب"
+
+msgid "Approval Date"
+msgstr "تاريخ الاعتماد"
+
+msgid "Discount Percent"
+msgstr "نسبة الخصم"
+
+msgid "Only pending discount requests can be approved."
+msgstr "يمكن اعتماد طلبات الخصم المعلقة فقط."
+
+msgid "Discount threshold must be between 0 and 100."
+msgstr "يجب أن يكون حد الخصم بين 0 و100."
+
+msgid "No active discount approval rule applies to this order."
+msgstr "لا تنطبق قاعدة اعتماد خصم نشطة على هذا الطلب."
+
+msgid "The customer has no phone number for WhatsApp."
+msgstr "لا يوجد رقم هاتف للعميل لاستخدام WhatsApp."
+
+msgid "%s discount approval"
+msgstr "اعتماد خصم %s"
+
+msgid "Discounts of %(threshold)s%% or more require manager approval."
+msgstr "تتطلب الخصومات بنسبة %(threshold)s%% أو أكثر اعتماد المدير."
+
+msgid "Only a sales manager may reject a discount request."
+msgstr "يمكن لمدير المبيعات فقط رفض طلب الخصم."
+
+msgid "Only pending discount requests can be rejected."
+msgstr "يمكن رفض طلبات الخصم المعلقة فقط."
+
+msgid "This order already has an approved discount request."
+msgstr "لدى هذا الطلب طلب خصم معتمد بالفعل."
+
+msgid "You cannot read KPIs for this company."
+msgstr "لا يمكنك قراءة مؤشرات الأداء لهذه الشركة."
+
+msgid "Discount Rules"
+msgstr "قواعد الخصم"
+
+msgid "Sales approval rules by company"
+msgstr "قواعد اعتماد المبيعات حسب الشركة"
+
+msgid "Sales discount requests by company"
+msgstr "طلبات خصم المبيعات حسب الشركة"
