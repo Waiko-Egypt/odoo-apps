@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_waiko_hr_geofence_user,waiko.hr.geofence user,model_waiko_hr_geofence,hr.group_hr_user,1,1,1,0
+access_waiko_hr_loan_user,waiko.hr.loan user,model_waiko_hr_loan,hr.group_hr_user,1,1,1,0
+access_waiko_hr_loan_installment_user,waiko.hr.loan.installment user,model_waiko_hr_loan_installment,hr.group_hr_user,1,1,1,0
+access_waiko_hr_document_user,waiko.hr.document user,model_waiko_hr_document,hr.group_hr_user,1,1,1,0

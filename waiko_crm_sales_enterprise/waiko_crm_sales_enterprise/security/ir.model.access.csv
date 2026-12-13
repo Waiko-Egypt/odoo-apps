@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_waiko_sale_rule_user,waiko.sale.rule user,model_waiko_sale_approval_rule,sales_team.group_sale_manager,1,1,1,1
+access_waiko_sale_discount_approval_user,waiko.sale.discount.approval user,model_waiko_sale_discount_approval,sales_team.group_sale_user,1,0,1,0
+access_waiko_sale_discount_approval_manager,waiko.sale.discount.approval manager,model_waiko_sale_discount_approval,sales_team.group_sale_manager,1,1,1,1

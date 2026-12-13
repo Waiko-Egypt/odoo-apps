@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_waiko_pos_floor_user,waiko.pos.floor user,model_waiko_pos_floor,point_of_sale.group_pos_user,1,0,0,0
+access_waiko_pos_floor_manager,waiko.pos.floor manager,model_waiko_pos_floor,point_of_sale.group_pos_manager,1,1,1,1
+access_waiko_pos_table_user,waiko.pos.table user,model_waiko_pos_table,point_of_sale.group_pos_user,1,0,0,0
+access_waiko_pos_table_manager,waiko.pos.table manager,model_waiko_pos_table,point_of_sale.group_pos_manager,1,1,1,1
+access_waiko_pos_split_payment_user,waiko.pos.split.payment user,model_waiko_pos_split_payment,base.group_user,1,1,1,0
+access_waiko_pos_return_approval_user,waiko.pos.return.approval user,model_waiko_pos_return_approval,point_of_sale.group_pos_user,1,0,0,0
+access_waiko_pos_return_approval_manager,waiko.pos.return.approval manager,model_waiko_pos_return_approval,point_of_sale.group_pos_manager,1,1,1,1
+access_waiko_pos_receipt_template_user,waiko.pos.receipt.template user,model_waiko_pos_receipt_template,point_of_sale.group_pos_user,1,0,0,0
+access_waiko_pos_receipt_template_manager,waiko.pos.receipt.template manager,model_waiko_pos_receipt_template,point_of_sale.group_pos_manager,1,1,1,1
+access_waiko_pos_return_approval_log_user,waiko.pos.return.approval.log user,model_waiko_pos_return_approval_log,point_of_sale.group_pos_user,1,0,1,0

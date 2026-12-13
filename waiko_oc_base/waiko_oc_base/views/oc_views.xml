@@ -1,0 +1,45 @@
+<odoo>
+  <record id="view_waiko_oc_audit_tree" model="ir.ui.view">
+    <field name="name">waiko.oc.audit.log.tree</field>
+    <field name="model">waiko.oc.audit.log</field>
+    <field name="arch" type="xml">
+      <tree>
+        <field name="event_date"/>
+        <field name="name"/>
+        <field name="company_id"/>
+        <field name="user_id"/>
+        <field name="action"/>
+        <field name="model_name"/>
+        <field name="record_id"/>
+      </tree>
+    </field>
+  </record>
+  <record id="view_waiko_oc_audit_form" model="ir.ui.view">
+    <field name="name">waiko.oc.audit.log.form</field>
+    <field name="model">waiko.oc.audit.log</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="name"/>
+            <field name="company_id"/>
+            <field name="user_id"/>
+            <field name="event_date"/>
+            <field name="action"/>
+            <field name="model_name"/>
+            <field name="record_id"/>
+            <field name="details"/>
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_waiko_oc_audit" model="ir.actions.act_window">
+    <field name="name">Audit Log</field>
+    <field name="res_model">waiko.oc.audit.log</field>
+    <field name="view_mode">tree,form</field>
+  </record>
+  <menuitem id="menu_waiko_oc_root" name="OC ERP" groups="base.group_system"/>
+  <menuitem id="menu_waiko_oc_audit" name="Audit Log" parent="menu_waiko_oc_root"
+            action="action_waiko_oc_audit" groups="base.group_system"/>
+</odoo>
