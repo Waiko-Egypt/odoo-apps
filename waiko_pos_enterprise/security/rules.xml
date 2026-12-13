@@ -1,0 +1,32 @@
+<odoo>
+  <record id="rule_waiko_pos_floor_company" model="ir.rule">
+    <field name="name">POS floors by company</field>
+    <field name="model_id" ref="model_waiko_pos_floor"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_pos_table_company" model="ir.rule">
+    <field name="name">POS tables by company</field>
+    <field name="model_id" ref="model_waiko_pos_table"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_pos_split_company" model="ir.rule">
+    <field name="name">POS bill split allocations by company</field>
+    <field name="model_id" ref="model_waiko_pos_split_payment"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_pos_return_approval_company" model="ir.rule">
+    <field name="name">POS return approvals by company</field>
+    <field name="model_id" ref="model_waiko_pos_return_approval"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_pos_receipt_company" model="ir.rule">
+    <field name="name">Receipt templates by company</field>
+    <field name="model_id" ref="model_waiko_pos_receipt_template"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_pos_return_log_company" model="ir.rule">
+    <field name="name">POS return verification logs by company</field>
+    <field name="model_id" ref="model_waiko_pos_return_approval_log"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+</odoo>

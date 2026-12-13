@@ -1,0 +1,22 @@
+<odoo>
+  <record id="rule_waiko_stock_count_company" model="ir.rule">
+    <field name="name">Cycle count sessions by company</field>
+    <field name="model_id" ref="model_waiko_stock_cycle_count"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_stock_count_line_company" model="ir.rule">
+    <field name="name">Cycle count lines by company</field>
+    <field name="model_id" ref="model_waiko_stock_cycle_count_line"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_stock_expiry_company" model="ir.rule">
+    <field name="name">Expiry alert rules by company</field>
+    <field name="model_id" ref="model_waiko_stock_expiry_alert"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_stock_expiry_log_company" model="ir.rule">
+    <field name="name">Expiry alerts by company</field>
+    <field name="model_id" ref="model_waiko_stock_expiry_alert_log"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+</odoo>

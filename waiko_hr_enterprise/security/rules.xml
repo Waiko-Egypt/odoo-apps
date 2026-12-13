@@ -1,0 +1,22 @@
+<odoo>
+  <record id="rule_waiko_hr_geofence_company" model="ir.rule">
+    <field name="name">Attendance geofences by company</field>
+    <field name="model_id" ref="model_waiko_hr_geofence"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_hr_loan_company" model="ir.rule">
+    <field name="name">Employee loans by company</field>
+    <field name="model_id" ref="model_waiko_hr_loan"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_hr_loan_installment_company" model="ir.rule">
+    <field name="name">Loan installments by company</field>
+    <field name="model_id" ref="model_waiko_hr_loan_installment"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+  <record id="rule_waiko_hr_document_company" model="ir.rule">
+    <field name="name">Employee documents by company</field>
+    <field name="model_id" ref="model_waiko_hr_document"/>
+    <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+  </record>
+</odoo>
